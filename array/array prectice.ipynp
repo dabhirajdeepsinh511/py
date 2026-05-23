@@ -1,0 +1,47 @@
+import array 
+
+# arr = np.array([1,2,3,4,5])
+# print(arr)
+# print(type (arr))
+
+#3
+# arr =np.array(20)
+# print(arr)
+# print(type(arr))
+# print(arr.ndim)
+
+#4
+# arr = np.array([1,2,3,4,5])
+# print(arr)
+# print(arr.ndim)
+
+#5
+# arr = np.array([[1,2,3],[4,5,6]])
+# print(arr)
+# print(type(arr))
+
+#6
+
+# arr = ([[[1,2,3],[4,5,6]],[[7,8,9],[10,11,12]]])
+# print(arr  )
+# print(arr.ndim)
+
+#7
+
+# a= np.array(42)
+# b = np.array([1,2,3,4])
+# c = np.array([1,2,3],[4,5,6])
+# d = np.array([[[1,2,3]]])
+
+#8
+
+# arr = array.array([1,2,3,4,5], ndim= 5)
+# print(arr)
+# print(arr.ndim)
+    
+# 9 
+
+arr = array.array([1,2,3,4])
+print(arr[0])
+
+#10
